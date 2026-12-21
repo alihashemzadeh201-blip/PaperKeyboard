@@ -1,0 +1,6 @@
+{
+  "name": "کاغذکلید — کیبورد مجازی روی کاغذ",
+  "description": "صفحه کلید مجازی تحت وب با تشخیص دست و برگه چاپ‌شده توسط دوربین برای تایپ فارسی و انگلیسی روی کاغذ.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
